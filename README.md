@@ -42,7 +42,6 @@ Paper PDFs were not supplied for v0.5–v0.7. Authoritative plain-text versions 
 ## What is not here
 
 - **Round 5 / v0.8.** Still open. Handoffs, the conductor handover (it briefs v0.8), and the original zips that mix Round 5 files with earlier material are staged separately under `hold-round5/` and are not for upload.
-- **Name Badge Networking.** Out of scope.
 - **The raw Claude share chat.** Excluded; `conductor/CLAUDE_SHARE_19fca05d_DIGEST.md` is the history-seat digest.
 - **Already-public work**, linked rather than copied:
   - https://github.com/RMac-triadicIntelligence/commons-dwelling-grace
@@ -68,4 +67,4 @@ Work dates are 2026-11-09, America/Chicago, with a few packets re-sent on 2026-1
 
 ## License
 
-Apache License 2.0. See `LICENSE` and `NOTICE`.
+Business Source License 1.1. Licensor: Soulshine. Non-production use is free; production use requires a commercial license from the Licensor. On 2030-12-25 the work converts to the Apache License, Version 2.0. Copies published before 2026-12-25 remain available under Apache-2.0 as published. See `LICENSE` and `NOTICE`.
